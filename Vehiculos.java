@@ -1,0 +1,25 @@
+import java.util.Scanner;
+public class Vehiculos{
+	public static void main(String args[]){
+	Scanner sc=new Scanner(System.in);
+	double comision=0, venta=0, v1, v2, v3, v4, total=0;
+	System.out.println( "Ingresa el monto de todas tus ventas " );
+	System.out.println( "Ingresa el monto de  tu venta 1. " );
+	v1= sc.nextDouble( );
+	System.out.println( "Ingresa el monto de  tu venta 2. " );
+	v2= sc.nextDouble( );
+	System.out.println( "Ingresa el monto de  tu venta 3 " );
+	v3= sc.nextDouble( );
+	System.out.println( "Ingresa el monto de  tu venta 4. " );
+	v4= sc.nextDouble( );
+	venta=(v1+v2+v3+v4);
+
+	if (venta == 10000 )
+	comision= venta * 0.02;
+		else if (venta>10000000 && venta<=15000000)
+		comision =venta* 0.04;
+			else if ( venta <15000000);
+			comision=venta * 0.1;
+	System.out.println( " Tu comision fue: " + comision );	
+	}
+}
